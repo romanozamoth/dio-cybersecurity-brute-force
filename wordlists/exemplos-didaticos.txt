@@ -1,0 +1,9 @@
+Exemplos conceituais, nao destinados a execucao:
+
+Identidade ficticia: <CONTA_DE_LABORATORIO_A>
+Identidade ficticia: <CONTA_DE_LABORATORIO_B>
+Candidato simbolico: <SENHA_FICTICIA_A>
+Candidato simbolico: <SENHA_FICTICIA_B>
+
+Uma wordlist representa uma colecao de candidatos. Os marcadores acima
+nao sao credenciais reais nem uma lista operacional de senhas.
